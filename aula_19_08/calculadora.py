@@ -7,3 +7,6 @@ def calcular_desconto(preco:float, percentual:float) -> float:
     preco_final = preco - desconto
     return round(preco_final, 2)
 
+if __name__ == "__main__":
+    resultado = calcular_desconto(100.0, 10.0)
+    print(f"Preço final: R$ {resultado:.2f}")
